@@ -8,7 +8,10 @@
 - Выберите тип тренировки (например, бег, плавание, йога) и заполните необходимые поля (дистанцию, время, количество повторений и т. д.).
 - Сохраните тренировку.
 
-![image](https://github.com/58090601/FP/assets/102615377/161f4f8d-0434-4e95-b327-21fbf8e5a924)
-![image](https://github.com/58090601/FP/assets/102615377/b3a40bad-28c2-44ce-a38a-a51b93381302)
-![image](https://github.com/58090601/FP/assets/102615377/28cd9815-525e-44fb-8cdd-b329e1d4f721)
+![image](https://github.com/58090601/FP/assets/102615377/99f91e99-a255-4266-a015-2d3960889ce2)
+![image](https://github.com/58090601/FP/assets/102615377/0d0fb0af-e0c0-4b86-a2e9-d10ed5cb9d29)
+
+![image](https://github.com/58090601/FP/assets/102615377/d81b207f-7bc7-4bc8-850d-8d0eaa257c09)
+![image](https://github.com/58090601/FP/assets/102615377/6691f220-faf0-4188-881d-4362c0e3736f)
+
 
